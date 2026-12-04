@@ -54,6 +54,14 @@ function main(): void {
     fail(`${FILE_NAME} is ${width}x${height} (want ${WANT_WIDTH}x${WANT_HEIGHT})`);
   }
 
+  // Whole-image check: the file must end with a proper IEND chunk
+  // (12 trailing bytes: zero length, "IEND", CRC), so a truncated
+  // write is caught here instead of reaching the judge.
+  const tail = readFileSync(source).subarray(info.size - 12);
+  if (tail.readUInt32BE(0) !== 0 || tail.toString("ascii", 4, 8) !== "IEND") {
+    fail(`${FILE_NAME} is truncated: no IEND chunk at the end`);
+  }
+
   const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
   mkdirSync(outDir, { recursive: true });
   copyFileSync(source, join(outDir, FILE_NAME));
