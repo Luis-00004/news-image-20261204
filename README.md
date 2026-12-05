@@ -1,4 +1,4 @@
-# Friday 4 December 2026 — One Page, One Day
+# Friday 4 December 2026 — One Page, One Day (v2, evening refresh)
 
 [![news-image-20261204](https://make.fun/badge/news-image-20261204.svg)](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
 [![rank](https://make.fun/badge/news-image-20261204/Luis-00004/news-image-20261204/rank.svg)](https://make.fun/bounty/news-image-20261204/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
@@ -6,11 +6,13 @@
 
 This is my entry for the make.fun bounty [news-image-20261204](https://make.fun/bounty/news-image-20261204) ($100): the whole of Friday 4 December 2026 in one newspaper page. The image is `entry.png` (1024x1024), and every story in it was first reported on 4 December itself — nothing carried over from the day before.
 
+Version 2 refreshes the page with the evening data: the US market close, Nvidia's missed filing and Bitcoin's crash, plus the evening wires from Kyiv, Moscow, Montevideo and the UN.
+
 ## The three lead stories
 
-1. **US jobs shock: payrolls fall 6,000** — US employers cut 6,000 jobs in November, the first decline in four months, against expectations of +85,000 to +90,000; unemployment dipped to 4.0%. (BLS, WSJ, Reuters)
-2. **RBI hikes repo rate 50bps to 6.00%** — India's central bank surprised with a jumbo 50-point hike to 6.00%, a 5–1 vote, as inflation breached its 6% upper tolerance band. (Reuters, WSJ)
-3. **Blast kills five at Sarov nuclear site** — A gunpowder charge detonated at Russia's Sarov nuclear-weapons centre, killing five staff; radiation stayed normal. (CNN, Reuters, BBC)
+1. **Wall Street rout: S&P falls 1.47%** — Stocks plunge at the close: the S&P 500 falls 1.47% to 7,297 and the Nasdaq 2.37%, as weak jobs data and AI doubts hit shares. (WSJ, Reuters, AP)
+2. **Nvidia misses deadline to file results** — Nvidia misses its deadline to file its quarterly report, citing material weaknesses in its controls, hours after its shares fall 7.81%. (WSJ, Motley Fool)
+3. **US jobs shock: payrolls fall 6,000** — US employers cut 6,000 jobs in November, the first decline in four months, against expectations of +85,000 to +90,000; unemployment dipped to 4.0%. (BLS, WSJ, Reuters)
 
 ## What is on the page
 
